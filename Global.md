@@ -99,24 +99,24 @@ Loads module at the `path` and returns it and throws an *error* if there is no m
 
 ### `obj`
 
-[To module](/docs/std/obj.md)
+[To module](https://github.com/sty00a4-code/lu/wiki/Object)
 
 ### `str`
 
-[To module](/docs/std/str.md)
+[To module](https://github.com/sty00a4-code/lu/wiki/String)
 
 ### `vec`
 
-[To module](/docs/std/vec.md)
+[To module](https://github.com/sty00a4-code/lu/wiki/Vector)
 
 ### `math`
 
-[To module](/docs/std/math.md)
+[To module](https://github.com/sty00a4-code/lu/wiki/Math)
 
 ### `os`
 
-[To module](/docs/std/os.md)
+[To module](https://github.com/sty00a4-code/lu/wiki/Os)
 
 ### `fs`
 
-[To module](/docs/std/fs.md)
+[To module](https://github.com/sty00a4-code/lu/wiki/Fs)
